@@ -1,0 +1,8 @@
+{
+  "name": "Dr Sharma",
+  "email": "drsharma2@test.com",
+  "password": "Test12345",
+  "bio": "Licensed therapist",
+  "specializations": ["Anxiety", "Stress"],
+  "languages": ["English", "Hindi"]
+}
